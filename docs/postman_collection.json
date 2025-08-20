@@ -1,0 +1,54 @@
+{
+    "info": {
+        "name": "Article API",
+        "_postman_id": "article-api-collection",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Create Article",
+            "request": {
+                "method": "POST",
+                "header": [{"key":"Content-Type","value":"application/json"}],
+                "url": {"raw":"http://localhost:3000/article/","host":["http://localhost:3000"], "path":["article",""]},
+                "body": {
+                "mode": "raw",
+                "raw": "{\"title\":\"Contoh judul panjang minimal 20 chars...\",\"content\":\"Pemrograman web modern membutuhkan pemahaman yang tidak hanya terbatas pada satu bahasa saja, melainkan juga kemampuan untuk mengintegrasikan berbagai teknologi seperti backend, frontend, database, serta deployment agar aplikasi berjalan optimal.\",\"category\":\"tech\",\"status\":\"draft\"}"
+                }
+            }
+        },
+        {
+            "name": "List Articles",
+            "request": {
+                "method": "GET",
+                "url": {"raw":"http://localhost:3000/article/10/0","host":["http://localhost:3000"], "path":["article","10","0"]}
+            }
+        },
+        {
+            "name": "Get Article",
+            "request": {
+                "method": "GET",
+                "url": {"raw":"http://localhost:3000/article/1","host":["http://localhost:3000"], "path":["article","1"]}
+            }
+        },
+        {
+            "name": "Update Article (POST)",
+            "request": {
+                "method": "POST",
+                "header": [{"key":"Content-Type","value":"application/json"}],
+                "url": {"raw":"http://localhost:3000/article/1","host":["http://localhost:3000"], "path":["article","1"]},
+                "body": {
+                "mode": "raw",
+                "raw": "{\"title\":\"Updated title long enough to pass validation\",\"content\":\"Teknologi web saat ini berkembang sangat pesat. Framework seperti Laravel, React, dan Fiber di Go membantu developer membangun aplikasi dengan cepat dan terstruktur. Tantangannya bukan hanya menulis kode, melainkan juga memahami konsep desain sistem, keamanan, serta efisiensi dalam pengolahan data yang besar.\",\"category\":\"news\",\"status\":\"publish\"}"
+                }
+            }
+        },
+        {
+            "name": "Delete Article (POST)",
+            "request": {
+                "method": "POST",
+                "url": {"raw":"http://localhost:3000/article/1/delete","host":["http://localhost:3000"], "path":["article","1","delete"]}
+            }
+        }
+    ]
+}

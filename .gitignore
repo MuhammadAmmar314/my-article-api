@@ -1,0 +1,46 @@
+# ========================
+# Frontend / React + Vite
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env*
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ========================
+# Backend / Go
+# ========================
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+bin/
+build/
+out/
+
+# ========================
+# OS / Editor
+# ========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.env
+
+# ========================
+# Temporary / Logs
+# ========================
+*.tmp
+*.swp
+*.log
